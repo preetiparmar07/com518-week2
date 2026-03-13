@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "ESNext",
+    "strict": true,
+    "noEmit": false,
+    "skipLibCheck": true
+  },
+  "files": ["index.ts"]
+}
+
